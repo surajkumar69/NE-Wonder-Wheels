@@ -19,9 +19,9 @@ export const DESTINATIONS: Destination[] = [
     regionTag: "Dibang Valley",
     image: "/images/dest-anini-chigu-camp.webp",
     imageAlt:
-      "Chigu Camp in Anini, Dibang Valley, Arunachal Pradesh — canvas camping tents in a lush green alpine meadow by a clear mountain stream surrounded by pine-forested Himalayan peaks",
+      "Actual photograph of Chigu Camp in Anini, Dibang Valley, Arunachal Pradesh — iconic row of red A-frame wooden cottages and thatched pavilion beneath snow-dusted Himalayan mountain walls under a crisp blue sky",
     description:
-      "Remote alpine meadows, pine forests, and riverside camping at Chigu Camp nestled deep inside Arunachal's misty Dibang Valley.",
+      "Iconic red A-frame cottages, wooden boardwalks, and towering snow-dusted mountains at Chigu Camp nestled deep inside Arunachal's Dibang Valley.",
     featured: true,
   },
   {
