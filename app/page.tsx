@@ -466,11 +466,11 @@ export default function HomePage() {
           </div>
 
           <p className="mt-7 text-xs text-[#60778e] text-center max-w-4xl mx-auto leading-relaxed">
-            Anini (Chigu Camp) photo supplied by N E Wonder Wheels. Mechuka, Tawang, and Sikkim
-            visuals are AI-generated editorial illustrations. Photos for Umrangso (Jor Teron, CC
-            BY-SA 4.0), Cherrapunji (Vikramjit Kakati, CC BY-SA 4.0), Shillong (Mohit28892, CC0),
-            Kaziranga (Joydeep Chakraborty, CC BY-SA 4.0), and Manas (Devarshi.talukdar.9, CC BY-SA
-            4.0) are from Wikimedia Commons.{" "}
+            Anini (Chigu Camp) photo supplied by N E Wonder Wheels. Tawang and Sikkim visuals are
+            AI-generated editorial illustrations. Photos for Mechuka (Quentin Talon &amp; Mario
+            Geiger, CC BY-SA 3.0), Umrangso (Jor Teron, CC BY-SA 4.0), Cherrapunji (Vikramjit
+            Kakati, CC BY-SA 4.0), Shillong (Mohit28892, CC0), Kaziranga (Joydeep Chakraborty, CC
+            BY-SA 4.0), and Manas (Devarshi.talukdar.9, CC BY-SA 4.0) are from Wikimedia Commons.{" "}
             <Link href="/destinations" className="text-[#075A9C] font-semibold hover:underline">
               Explore all destinations →
             </Link>

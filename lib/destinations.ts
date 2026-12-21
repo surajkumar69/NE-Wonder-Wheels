@@ -32,7 +32,7 @@ export const DESTINATIONS: Destination[] = [
     regionTag: "Shi Yomi",
     image: "/images/dest-mechuka.webp",
     imageAlt:
-      "Panoramic view of Mechuka Valley in Arunachal Pradesh with rolling emerald meadows, the turquoise Siyom River, wooden Himalayan homes, and snow-capped peaks",
+      "Real panoramic photograph of Mechuka Valley in Arunachal Pradesh showing rolling green meadows, the winding Siyom River, distant mountain town, and blue Eastern Himalayan peaks",
     description:
       "Sweeping green alpine pastures, the winding Siyom River, traditional wooden villages, and snow-dusted Himalayan horizons.",
     featured: true,
