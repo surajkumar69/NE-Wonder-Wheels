@@ -369,7 +369,7 @@ export function BookingForm({
             id="additional-message"
             name="message"
             rows={3}
-            placeholder="Mention your planned route (e.g., Anini, Mechuka, Tawang, Sikkim, Umrangso, Cherrapunji, Shillong, Kaziranga, Manas), preferred pickup time, or tariff questions..."
+            placeholder="Mention your planned route (e.g., Anini, Mechuka, Tawang, Sikkim, Umrangso, Cherrapunji, Shillong, Dawki, Kaziranga, Manas), preferred pickup time, or tariff questions..."
             value={message}
             onChange={(e) => setMessage(e.target.value)}
             className="w-full rounded-xl border border-[#c7d9e8] bg-white px-4 py-3 text-sm text-[#102B45] placeholder:text-[#869cb0] resize-y"

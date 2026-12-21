@@ -10,12 +10,12 @@ import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 export const metadata: Metadata = {
   title: "Northeast India Road-Trip Destinations",
   description:
-    "Explore iconic self-drive destinations from Guwahati with N E Wonder Wheels: Anini (Chigu Camp), Mechuka, Tawang (Madhuri Lake), Sikkim (Gurudongmar Lake), Umrangso Golf Field, Cherrapunji Falls, Shillong, Kaziranga National Park, and Manas National Park.",
+    "Explore iconic self-drive destinations from Guwahati with N E Wonder Wheels: Anini (Chigu Camp), Mechuka, Tawang (Madhuri Lake), Sikkim (Gurudongmar Lake), Umrangso Golf Field, Cherrapunji Falls, Shillong, Dawki River, Kaziranga National Park, and Manas National Park.",
   openGraph: {
     title: "Northeast India Destinations | N E Wonder Wheels",
     description:
-      "Plan your self-drive car or bike journey from Guwahati to Anini, Mechuka, Tawang, Sikkim, Umrangso, Cherrapunji, Shillong, Kaziranga & Manas.",
-    images: [{ url: "/images/dest-mechuka.webp", width: 1152, height: 864 }],
+      "Plan your self-drive car or bike journey from Guwahati to Anini, Mechuka, Tawang, Sikkim, Umrangso, Cherrapunji, Shillong, Dawki River, Kaziranga & Manas.",
+    images: [{ url: "/images/dest-dawki-river.webp", width: 1152, height: 864 }],
   },
 };
 
@@ -72,13 +72,13 @@ export default function DestinationsPage() {
           <p className="mt-8 text-xs text-[#60778e] text-center max-w-4xl mx-auto leading-relaxed">
             Please check current road conditions, permits (such as Inner Line Permits where
             applicable), and seasonal safari timings before planning your route. Anini (Chigu
-            Camp) and Umrangso (Golf Field) photos supplied by N E Wonder Wheels. Tawang (Madhuri
-            Lake) and Sikkim (Gurudongmar Lake) images are illustrative AI-generated editorial
-            visuals. Destination photographs for Mechuka (Quentin Talon &amp; Mario Geiger, CC
-            BY-SA 3.0), Cherrapunji / Nohkalikai Falls (Vikramjit Kakati, CC BY-SA 4.0), Shillong
-            / Umiam Lake (Mohit28892, CC0), Kaziranga National Park (Joydeep Chakraborty, CC
-            BY-SA 4.0), and Manas National Park (Devarshi.talukdar.9, CC BY-SA 4.0) are sourced
-            from Wikimedia Commons.
+            Camp), Umrangso (Golf Field), and Dawki River photos supplied by N E Wonder Wheels.
+            Tawang (Madhuri Lake) and Sikkim (Gurudongmar Lake) images are illustrative
+            AI-generated editorial visuals. Destination photographs for Mechuka (Quentin Talon &amp;
+            Mario Geiger, CC BY-SA 3.0), Cherrapunji / Nohkalikai Falls (Vikramjit Kakati, CC BY-SA
+            4.0), Shillong / Umiam Lake (Mohit28892, CC0), Kaziranga National Park (Joydeep
+            Chakraborty, CC BY-SA 4.0), and Manas National Park (Devarshi.talukdar.9, CC BY-SA 4.0)
+            are sourced from Wikimedia Commons.
           </p>
 
           {/* CTA Banner */}

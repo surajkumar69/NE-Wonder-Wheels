@@ -447,14 +447,14 @@ export default function HomePage() {
               <p className="mt-2.5 text-sm sm:text-base text-[#445B73] max-w-2xl">
                 Plan your self-drive expedition from Guwahati to Anini (Chigu Camp), Mechuka,
                 Tawang (Madhuri Lake), Sikkim (Gurudongmar Lake), Umrangso Golf Field,
-                Cherrapunji Falls, Shillong, Kaziranga, and Manas National Park.
+                Cherrapunji Falls, Shillong, Dawki River, Kaziranga, and Manas National Park.
               </p>
             </div>
             <Link
               href="/destinations"
               className="inline-flex items-center gap-1.5 text-sm font-bold text-[#075A9C] hover:text-[#188B35] transition-colors shrink-0"
             >
-              <span>View All 9 Destinations</span>
+              <span>View All 10 Destinations</span>
               <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </Link>
           </div>
@@ -466,11 +466,12 @@ export default function HomePage() {
           </div>
 
           <p className="mt-7 text-xs text-[#60778e] text-center max-w-4xl mx-auto leading-relaxed">
-            Anini (Chigu Camp) and Umrangso (Golf Field) photos supplied by N E Wonder Wheels.
-            Tawang and Sikkim visuals are AI-generated editorial illustrations. Photos for Mechuka
-            (Quentin Talon &amp; Mario Geiger, CC BY-SA 3.0), Cherrapunji (Vikramjit Kakati, CC
-            BY-SA 4.0), Shillong (Mohit28892, CC0), Kaziranga (Joydeep Chakraborty, CC BY-SA 4.0),
-            and Manas (Devarshi.talukdar.9, CC BY-SA 4.0) are from Wikimedia Commons.{" "}
+            Anini (Chigu Camp), Umrangso (Golf Field), and Dawki River photos supplied by N E
+            Wonder Wheels. Tawang and Sikkim visuals are AI-generated editorial illustrations.
+            Photos for Mechuka (Quentin Talon &amp; Mario Geiger, CC BY-SA 3.0), Cherrapunji
+            (Vikramjit Kakati, CC BY-SA 4.0), Shillong (Mohit28892, CC0), Kaziranga (Joydeep
+            Chakraborty, CC BY-SA 4.0), and Manas (Devarshi.talukdar.9, CC BY-SA 4.0) are from
+            Wikimedia Commons.{" "}
             <Link href="/destinations" className="text-[#075A9C] font-semibold hover:underline">
               Explore all destinations →
             </Link>

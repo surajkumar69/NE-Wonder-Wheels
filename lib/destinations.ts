@@ -103,6 +103,19 @@ export const DESTINATIONS: Destination[] = [
     featured: true,
   },
   {
+    slug: "dawki-river",
+    name: "Dawki River",
+    landmark: "Umngot River",
+    state: "Meghalaya",
+    regionTag: "West Jaintia Hills",
+    image: "/images/dest-dawki-river.webp",
+    imageAlt:
+      "Boats gliding across the crystal-clear emerald-turquoise waters of the Umngot (Dawki) River in Meghalaya framed by rocky gorge cliffs and lush green forest",
+    description:
+      "Famous for its glass-like emerald waters, wooden country boats, and dramatic rocky gorges along the scenic drive from Shillong.",
+    featured: true,
+  },
+  {
     slug: "kaziranga-national-park",
     name: "Kaziranga National Park",
     landmark: "One-Horned Rhinoceros",
