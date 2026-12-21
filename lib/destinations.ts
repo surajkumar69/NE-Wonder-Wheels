@@ -71,7 +71,7 @@ export const DESTINATIONS: Destination[] = [
     regionTag: "Dima Hasao",
     image: "/images/dest-umrangso-golf-field.webp",
     imageAlt:
-      "Lush green undulating highland golf field in Umrangso, Dima Hasao, Assam overlooking a shimmering blue reservoir lake and rolling green hills",
+      "Actual photograph of Umrangso Golf Field in Dima Hasao, Assam showing the sweeping lakeside golf ground overlooking the deep blue Kopili reservoir lake, distant hills, and cottages under a clear blue sky",
     description:
       "Rolling emerald highland fairways and breezy hillside panoramas overlooking the calm blue reservoir waters of Dima Hasao.",
     featured: true,

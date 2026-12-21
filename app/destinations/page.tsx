@@ -72,13 +72,13 @@ export default function DestinationsPage() {
           <p className="mt-8 text-xs text-[#60778e] text-center max-w-4xl mx-auto leading-relaxed">
             Please check current road conditions, permits (such as Inner Line Permits where
             applicable), and seasonal safari timings before planning your route. Anini (Chigu
-            Camp) photo supplied by N E Wonder Wheels. Tawang (Madhuri Lake) and Sikkim
-            (Gurudongmar Lake) images are illustrative AI-generated editorial visuals. Destination
-            photographs for Mechuka (Quentin Talon &amp; Mario Geiger, CC BY-SA 3.0), Umrangso
-            (Jor Teron, CC BY-SA 4.0), Cherrapunji / Nohkalikai Falls (Vikramjit Kakati, CC BY-SA
-            4.0), Shillong / Umiam Lake (Mohit28892, CC0), Kaziranga National Park (Joydeep
-            Chakraborty, CC BY-SA 4.0), and Manas National Park (Devarshi.talukdar.9, CC BY-SA 4.0)
-            are sourced from Wikimedia Commons.
+            Camp) and Umrangso (Golf Field) photos supplied by N E Wonder Wheels. Tawang (Madhuri
+            Lake) and Sikkim (Gurudongmar Lake) images are illustrative AI-generated editorial
+            visuals. Destination photographs for Mechuka (Quentin Talon &amp; Mario Geiger, CC
+            BY-SA 3.0), Cherrapunji / Nohkalikai Falls (Vikramjit Kakati, CC BY-SA 4.0), Shillong
+            / Umiam Lake (Mohit28892, CC0), Kaziranga National Park (Joydeep Chakraborty, CC
+            BY-SA 4.0), and Manas National Park (Devarshi.talukdar.9, CC BY-SA 4.0) are sourced
+            from Wikimedia Commons.
           </p>
 
           {/* CTA Banner */}
