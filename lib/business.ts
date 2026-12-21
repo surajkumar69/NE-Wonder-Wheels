@@ -18,10 +18,13 @@ export const BUSINESS = {
     full: "R R Palace, Silpukhuri, Behind Hotel Rhino, Guwahati, 781003, Kamrup (M), Assam.",
   },
   siteUrl: "https://newonderwheels.com",
-  googleMapsSearchUrl:
-    "https://www.google.com/maps/search/?api=1&query=R+R+Palace+Silpukhuri+Behind+Hotel+Rhino+Guwahati+781003+Assam",
+  geo: {
+    latitude: 26.184626,
+    longitude: 91.762741,
+  },
+  googleMapsSearchUrl: "https://maps.google.com/?q=26.184626,91.762741",
   googleMapsEmbedUrl:
-    "https://maps.google.com/maps?q=Silpukhuri,+Behind+Hotel+Rhino,+Guwahati,+781003,+Assam&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    "https://maps.google.com/maps?q=26.184626,91.762741&t=&z=16&ie=UTF8&iwloc=&output=embed",
 } as const;
 
 export function buildWhatsAppUrl(message: string): string {

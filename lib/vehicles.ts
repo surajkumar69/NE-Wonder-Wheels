@@ -16,6 +16,10 @@ export interface Vehicle {
   vehicleType: string;
   image: string;
   imageAlt: string;
+  imageFit?: "cover" | "contain";
+  isRealPhoto?: boolean;
+  secondaryImage?: string;
+  secondaryImageAlt?: string;
   /** Editable pricing fields — leave null until official rates are provided */
   pricing: {
     dailyRate: string | null;
@@ -48,9 +52,14 @@ export const VEHICLES: Vehicle[] = [
     category: "car",
     categoryLabel: "Car Rental",
     vehicleType: "Self-Drive Car",
-    image: "/images/car-tata-curvv.webp",
+    image: "/images/car-tata-curvv-real.webp",
     imageAlt:
-      "Pearl white Tata Curvv coupe-SUV parked on a scenic Northeast India mountain highway with lush green Himalayan mountains, waterfall, and turquoise blue river behind it",
+      "Actual side-profile photograph of the red Tata Curvv coupe-SUV with gloss black cladding, rear spoiler, and machined alloy wheels available at N E Wonder Wheels in Guwahati",
+    imageFit: "contain",
+    isRealPhoto: true,
+    secondaryImage: "/images/car-tata-curvv.webp",
+    secondaryImageAlt:
+      "Illustrative AI-generated Tata Curvv coupe-SUV parked on a scenic Northeast India mountain highway with lush green Himalayan mountains, waterfall, and turquoise blue river behind it",
     pricing: {
       dailyRate: null,
       securityDeposit: null,

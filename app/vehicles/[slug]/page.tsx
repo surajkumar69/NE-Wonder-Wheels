@@ -81,22 +81,62 @@ export default async function VehicleDetailPage({
         {/* Main Split Layout */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
           {/* Image */}
-          <div className="lg:col-span-7">
-            <div className="overflow-hidden rounded-3xl border border-[#dce8f2] bg-[#eaf2f8] shadow-[0_12px_36px_-18px_rgba(16,43,69,0.22)]">
+          <div className="lg:col-span-7 space-y-4">
+            <div
+              className={`relative overflow-hidden rounded-3xl border border-[#dce8f2] shadow-[0_12px_36px_-18px_rgba(16,43,69,0.22)] ${
+                vehicle.imageFit === "contain" ? "bg-[#102B45]" : "bg-[#eaf2f8]"
+              }`}
+            >
+              {vehicle.imageFit === "contain" && (
+                <img
+                  src={vehicle.image}
+                  alt=""
+                  aria-hidden="true"
+                  className="absolute inset-0 w-full h-full object-cover blur-md scale-110 opacity-45"
+                />
+              )}
               <img
                 src={vehicle.image}
                 alt={vehicle.imageAlt}
                 width={1152}
                 height={864}
                 fetchPriority="high"
-                className="w-full aspect-[4/3] object-cover"
+                className={`relative w-full aspect-[4/3] ${
+                  vehicle.imageFit === "contain" ? "object-contain" : "object-cover"
+                }`}
               />
+              {vehicle.isRealPhoto && (
+                <span className="absolute top-4 left-4 inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-white/92 text-[#102B45] shadow-sm">
+                  Actual Fleet Photo
+                </span>
+              )}
             </div>
-            <p className="mt-3 text-xs text-[#60778e]">
-              Illustrative AI-generated photograph of {vehicle.name} against a Northeast India
-              mountain landscape. Actual vehicle colour/variant availability is confirmed upon
-              enquiry.
+            <p className="text-xs text-[#60778e]">
+              {vehicle.isRealPhoto
+                ? `Actual photograph of the ${vehicle.name} provided by N E Wonder Wheels.`
+                : `Illustrative AI-generated photograph of ${vehicle.name} against a Northeast India mountain landscape. Actual vehicle colour/variant availability is confirmed upon enquiry.`}
             </p>
+
+            {vehicle.secondaryImage && (
+              <div className="pt-2 space-y-2">
+                <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#075A9C]">
+                  Scenic Mountain-Route Preview
+                </p>
+                <div className="overflow-hidden rounded-2xl border border-[#dce8f2] bg-[#eaf2f8] max-w-md">
+                  <img
+                    src={vehicle.secondaryImage}
+                    alt={vehicle.secondaryImageAlt ?? `${vehicle.name} scenic preview`}
+                    width={1152}
+                    height={864}
+                    loading="lazy"
+                    className="w-full aspect-[4/3] object-cover"
+                  />
+                </div>
+                <p className="text-[11px] text-[#60778e]">
+                  Illustrative AI-generated mountain-road preview of {vehicle.name}.
+                </p>
+              </div>
+            )}
           </div>
 
           {/* Info & CTAs */}

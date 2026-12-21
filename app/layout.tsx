@@ -110,6 +110,12 @@ const jsonLd = {
     postalCode: BUSINESS.address.postalCode,
     addressCountry: "IN",
   },
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: BUSINESS.geo.latitude,
+    longitude: BUSINESS.geo.longitude,
+  },
+  hasMap: BUSINESS.googleMapsSearchUrl,
   areaServed: [
     { "@type": "City", name: "Guwahati" },
     { "@type": "State", name: "Assam" },

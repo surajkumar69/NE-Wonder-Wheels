@@ -16,19 +16,31 @@ export function VehicleCard({
 
   return (
     <article className="group flex flex-col h-full bg-white rounded-3xl border border-[#dce8f2] overflow-hidden shadow-[0_6px_28px_-16px_rgba(16,43,69,0.2)] transition-all duration-300 hover:-translate-y-1 hover:border-[#0799D5]/60 hover:shadow-[0_18px_38px_-18px_rgba(7,90,156,0.3)]">
-      {/* Mountain-themed Vehicle Image */}
+      {/* Vehicle Image */}
       <Link
         href={`/vehicles/${vehicle.slug}`}
-        className="relative block aspect-[4/3] w-full overflow-hidden bg-[#eaf2f8]"
+        className={`relative block aspect-[4/3] w-full overflow-hidden ${
+          vehicle.imageFit === "contain" ? "bg-[#102B45]" : "bg-[#eaf2f8]"
+        }`}
         aria-label={`View details for ${vehicle.name}`}
       >
+        {vehicle.imageFit === "contain" && (
+          <img
+            src={vehicle.image}
+            alt=""
+            aria-hidden="true"
+            className="absolute inset-0 w-full h-full object-cover blur-md scale-110 opacity-45"
+          />
+        )}
         <img
           src={vehicle.image}
           alt={vehicle.imageAlt}
           width={1152}
           height={864}
           loading={priority ? undefined : "lazy"}
-          className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
+          className={`relative w-full h-full transition-transform duration-500 ease-out group-hover:scale-[1.04] ${
+            vehicle.imageFit === "contain" ? "object-contain" : "object-cover"
+          }`}
         />
         <div
           aria-hidden="true"
@@ -43,6 +55,11 @@ export function VehicleCard({
         >
           {vehicle.categoryLabel}
         </span>
+        {vehicle.isRealPhoto && (
+          <span className="absolute top-4 right-4 inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-bold bg-white/92 text-[#102B45] shadow-sm">
+            Actual Photo
+          </span>
+        )}
         <span className="absolute bottom-3 left-4 inline-flex items-center gap-1.5 text-xs font-medium text-white/95 drop-shadow-sm">
           <MapPin className="w-3.5 h-3.5 text-[#65B82E]" aria-hidden="true" />
           Pickup: Guwahati
