@@ -11,6 +11,7 @@ const NAV_LINKS = [
   { href: "/", label: "Home" },
   { href: "/cars", label: "Car Rental" },
   { href: "/bikes", label: "Bike Rental" },
+  { href: "/destinations", label: "Destinations" },
   { href: "/booking", label: "Book Now" },
   { href: "/about", label: "About Us" },
   { href: "/contact", label: "Contact" },

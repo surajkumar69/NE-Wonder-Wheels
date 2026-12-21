@@ -71,6 +71,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/destinations" className="hover:text-white transition-colors">
+                  Destinations
+                </Link>
+              </li>
+              <li>
                 <Link href="/booking" className="hover:text-white transition-colors">
                   Booking Request
                 </Link>

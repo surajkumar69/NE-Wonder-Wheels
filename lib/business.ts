@@ -6,8 +6,8 @@ export const BUSINESS = {
   phoneTel: "tel:+919435037043",
   whatsappNumber: "919435037043",
   whatsappBaseUrl: "https://wa.me/919435037043",
-  email: "djkashyapghy@gmail.com",
-  emailHref: "mailto:djkashyapghy@gmail.com",
+  email: "ne.wonderwheels@gmail.com",
+  emailHref: "mailto:ne.wonderwheels@gmail.com",
   address: {
     line1: "R R Palace, Silpukhuri",
     line2: "Behind Hotel Rhino",

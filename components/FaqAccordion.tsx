@@ -27,7 +27,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "How can I check rental prices, security deposits, and fuel policies?",
     answer:
-      "Current rental rates, deposit details, kilometer terms, and vehicle specifications are shared directly upon enquiry so you receive accurate information for your travel dates. Message us on WhatsApp at 9435037043 or email djkashyapghy@gmail.com.",
+      "Current rental rates, deposit details, kilometer terms, and vehicle specifications are shared directly upon enquiry so you receive accurate information for your travel dates. Message us on WhatsApp at 9435037043 or email ne.wonderwheels@gmail.com.",
   },
   {
     question: "What documents are needed for self-drive pickup?",

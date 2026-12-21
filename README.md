@@ -5,7 +5,7 @@ Standalone, responsive self-drive vehicle rental website for **N E Wonder Wheels
 ## Business Details
 - **Name:** N E Wonder Wheels
 - **Phone / WhatsApp:** `9435037043` (`https://wa.me/919435037043`)
-- **Email:** `djkashyapghy@gmail.com`
+- **Email:** `ne.wonderwheels@gmail.com`
 - **Address:** R R Palace, Silpukhuri, Behind Hotel Rhino, Guwahati, 781003, Kamrup (M), Assam.
 
 ## Exact Vehicle Inventory

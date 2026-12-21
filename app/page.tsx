@@ -17,8 +17,10 @@ import {
   Sparkles,
 } from "lucide-react";
 import { CARS, BIKES } from "@/lib/vehicles";
+import { DESTINATIONS } from "@/lib/destinations";
 import { BUSINESS, buildWhatsAppUrl } from "@/lib/business";
 import { VehicleCard } from "@/components/VehicleCard";
+import { DestinationCard } from "@/components/DestinationCard";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { MountainDivider } from "@/components/MountainDivider";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
@@ -422,6 +424,56 @@ export default function HomePage() {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* ==========================================
+          5B. ICONIC NORTHEAST DESTINATIONS GALLERY
+          ========================================== */}
+      <section
+        id="destinations"
+        className="py-16 sm:py-22 px-4 sm:px-6 lg:px-8 bg-[#f4f8fc] border-b border-[#e1ecf5] scroll-mt-20"
+      >
+        <div className="max-w-7xl mx-auto">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+            <div>
+              <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-[#075A9C] mb-2">
+                <Mountain className="w-4 h-4 text-[#188B35]" aria-hidden="true" />
+                Explore Destinations
+              </p>
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-[#102B45] tracking-tight">
+                Where Will You <span className="text-brand-gradient">Drive Next?</span>
+              </h2>
+              <p className="mt-2.5 text-sm sm:text-base text-[#445B73] max-w-2xl">
+                Plan your self-drive expedition from Guwahati to Anini (Chigu Camp), Mechuka,
+                Tawang (Madhuri Lake), Sikkim (Gurudongmar Lake), Umrangso Golf Field,
+                Cherrapunji Falls, Shillong, Kaziranga, and Manas National Park.
+              </p>
+            </div>
+            <Link
+              href="/destinations"
+              className="inline-flex items-center gap-1.5 text-sm font-bold text-[#075A9C] hover:text-[#188B35] transition-colors shrink-0"
+            >
+              <span>View All 9 Destinations</span>
+              <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+            {DESTINATIONS.map((dest) => (
+              <DestinationCard key={dest.slug} destination={dest} />
+            ))}
+          </div>
+
+          <p className="mt-7 text-xs text-[#60778e] text-center max-w-4xl mx-auto leading-relaxed">
+            Anini, Mechuka, Tawang, and Sikkim visuals are AI-generated editorial illustrations.
+            Photos for Umrangso (Jor Teron, CC BY-SA 4.0), Cherrapunji (Vikramjit Kakati, CC BY-SA
+            4.0), Shillong (Mohit28892, CC0), Kaziranga (Joydeep Chakraborty, CC BY-SA 4.0), and
+            Manas (Devarshi.talukdar.9, CC BY-SA 4.0) are from Wikimedia Commons.{" "}
+            <Link href="/destinations" className="text-[#075A9C] font-semibold hover:underline">
+              Explore all destinations →
+            </Link>
+          </p>
         </div>
       </section>
 

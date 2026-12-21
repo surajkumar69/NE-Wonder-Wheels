@@ -8,7 +8,7 @@ import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 export const metadata: Metadata = {
   title: "Contact & Location in Guwahati",
   description:
-    "Contact N E Wonder Wheels in Guwahati: Phone 9435037043, Email djkashyapghy@gmail.com, Address R R Palace, Silpukhuri, Behind Hotel Rhino, Guwahati, 781003, Kamrup (M), Assam.",
+    "Contact N E Wonder Wheels in Guwahati: Phone 9435037043, Email ne.wonderwheels@gmail.com, Address R R Palace, Silpukhuri, Behind Hotel Rhino, Guwahati, 781003, Kamrup (M), Assam.",
 };
 
 export default function ContactPage() {
